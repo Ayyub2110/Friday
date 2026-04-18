@@ -1,0 +1,32 @@
+{
+  "brain": {
+    "llm_model": "llama3.1",
+    "stt_model": "base",
+    "time_window_seconds": 2.0
+  },
+  "sensory": {
+    "audio": {
+      "clap_threshold": 3000,
+      "speech_threshold": 800,
+      "record_seconds": 6,
+      "audio_rate": 16000,
+      "chunk_size": 1024
+    },
+    "vision": {
+      "camera_index": 0,
+      "min_detection_confidence": 0.7,
+      "min_tracking_confidence": 0.7
+    }
+  },
+  "personality": {
+    "voice_rate_speed": 175,
+    "require_security_approval": true
+  },
+  "autonomy": {
+    "cpu_alert_threshold": 85.0,
+    "ram_alert_threshold": 90.0,
+    "battery_alert_threshold": 15,
+    "check_interval_seconds": 10,
+    "action_cooldown_seconds": 120
+  }
+}

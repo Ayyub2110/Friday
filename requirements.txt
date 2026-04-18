@@ -1,0 +1,13 @@
+opencv-python
+mediapipe
+numpy
+pyaudio
+faster-whisper
+duckduckgo-search
+pyautogui
+psutil
+Pillow
+chromadb
+ollama
+rich
+pyttsx3
